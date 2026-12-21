@@ -1,0 +1,27 @@
+Column,Outliers,Decision
+Age,0,Retained for review
+DailyRate,0,Retained for review
+DistanceFromHome,0,Retained for review
+Education,0,Retained for review
+EmployeeCount,0,Retained for review
+EmployeeNumber,0,Retained for review
+EnvironmentSatisfaction,0,Retained for review
+HourlyRate,0,Retained for review
+JobInvolvement,0,Retained for review
+JobLevel,0,Retained for review
+JobSatisfaction,0,Retained for review
+MonthlyIncome,114,Retained for review
+MonthlyRate,0,Retained for review
+NumCompaniesWorked,52,Retained for review
+PercentSalaryHike,0,Retained for review
+PerformanceRating,226,Retained for review
+RelationshipSatisfaction,0,Retained for review
+StandardHours,0,Retained for review
+StockOptionLevel,85,Retained for review
+TotalWorkingYears,63,Retained for review
+TrainingTimesLastYear,238,Retained for review
+WorkLifeBalance,0,Retained for review
+YearsAtCompany,104,Retained for review
+YearsInCurrentRole,21,Retained for review
+YearsSinceLastPromotion,107,Retained for review
+YearsWithCurrManager,14,Retained for review
